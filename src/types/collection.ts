@@ -41,3 +41,15 @@ export type PaperModel = {
   scale: string | null;
   owned: boolean;
 };
+
+/** One set on the LEGO wishlist. `price` is approximate, in zł. */
+export type LegoSet = {
+  id: number;
+  setNumber: number;
+  year: number;
+  price: number;
+  url: string;
+  image: string;
+  alt: string;
+  series: string;
+};

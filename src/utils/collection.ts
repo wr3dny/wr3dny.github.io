@@ -4,7 +4,7 @@
 import { BOOK_FORMATS, type Edition } from "../types/collection";
 import { normalizeSearch } from "./search";
 
-export type CollectionName = "books" | "paperModels";
+export type CollectionName = "books" | "paperModels" | "lego";
 export type RecordValue =
   | string
   | number
@@ -66,6 +66,25 @@ export const COLLECTIONS: Record<
       { key: "title", kind: "text", required: true, initial: "" },
       { key: "scale", kind: "text" },
       { key: "owned", kind: "boolean", required: true, initial: false },
+    ],
+  },
+  lego: {
+    label: "Lista życzeń LEGO",
+    fields: [
+      id,
+      { key: "setNumber", kind: "integer", required: true, min: 1, initial: 0 },
+      {
+        key: "year",
+        kind: "integer",
+        required: true,
+        min: 1,
+        initial: new Date().getFullYear(),
+      },
+      { key: "price", kind: "integer", required: true, min: 0, initial: 0 },
+      { key: "url", kind: "text", required: true, initial: "" },
+      { key: "image", kind: "text", required: true, initial: "" },
+      { key: "alt", kind: "text", required: true, initial: "" },
+      { key: "series", kind: "text", required: true, initial: "" },
     ],
   },
 };

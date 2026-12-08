@@ -9,6 +9,7 @@ import { stubJson } from "./stubJson";
 
 const books = JSON.parse(readFileSync("public/data/books.json", "utf8"));
 const models = JSON.parse(readFileSync("public/data/paperModels.json", "utf8"));
+const lego = JSON.parse(readFileSync("public/data/lego.json", "utf8"));
 
 afterEach(() => {
   cleanup();
@@ -22,6 +23,8 @@ describe("collection validation", () => {
     expect(models.length).toBeGreaterThan(0);
     expect(validateRecords(books, "books")).toEqual([]);
     expect(validateRecords(models, "paperModels")).toEqual([]);
+    expect(lego.length).toBeGreaterThan(0);
+    expect(validateRecords(lego, "lego")).toEqual([]);
   });
 
   it("rejects duplicate IDs, bad types and a non-array file", () => {

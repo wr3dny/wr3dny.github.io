@@ -158,9 +158,25 @@ describe("Books page", () => {
 });
 
 describe("static pages", () => {
-  it("renders the LEGO wishlist links", () => {
+  it("renders the LEGO wishlist links, cheapest first", async () => {
+    stubJson({
+      "lego.json": [
+        { id: 1, setNumber: 2, year: 2026, price: 500, url: "https://a.test", image: "https://a.test/a.jpg", alt: "Drogi", series: "Icons" },
+        { id: 2, setNumber: 1, year: 2026, price: 100, url: "https://b.test", image: "https://b.test/b.jpg", alt: "Tani", series: "Icons" },
+      ],
+    });
     render(<Lego />);
-    expect(screen.getAllByRole("link").length).toBeGreaterThan(0);
+    const links = await screen.findAllByRole("link");
+    expect(links.map((link) => link.getAttribute("href"))).toEqual([
+      "https://b.test",
+      "https://a.test",
+    ]);
+  });
+
+  it("shows an error when the LEGO list cannot be loaded", async () => {
+    stubJson({});
+    render(<Lego />);
+    expect((await screen.findByRole("alert")).textContent).toContain("zestawów");
   });
 
   it("marks Wasgij as under construction and shows the graphic", () => {

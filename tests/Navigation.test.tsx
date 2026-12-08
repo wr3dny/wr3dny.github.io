@@ -20,9 +20,9 @@ describe("Navigation", () => {
       .getAllByRole("link")
       .map((link) => link.textContent)
       .filter(Boolean);
-    expect(links).toEqual(["Books", "LEGO", "Models", "Wasgij"]);
+    expect(links).toEqual(["Książki", "Lego", "Mały Modelarz", "Wasgij"]);
     expect(
-      screen.getByRole("link", { name: "Models" }).getAttribute("aria-current"),
+      screen.getByRole("link", { name: "Mały Modelarz" }).getAttribute("aria-current"),
     ).toBe("page");
 
     const menuButton = screen.getByRole("button", { name: "Otwórz menu" });

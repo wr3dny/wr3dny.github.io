@@ -8,8 +8,8 @@ export const PATHS = {
 
 /** Links shown in the top navigation, in this order. */
 export const NAV_ITEMS = [
-  { label: "Books", path: PATHS.BOOKS },
-  { label: "LEGO", path: PATHS.LEGO },
-  { label: "Models", path: PATHS.MODELS },
+  { label: "Książki", path: PATHS.BOOKS },
+  { label: "Lego", path: PATHS.LEGO },
+  { label: "Mały Modelarz", path: PATHS.MODELS },
   { label: "Wasgij", path: PATHS.WASGIJ },
 ] as const;

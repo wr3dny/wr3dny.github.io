@@ -1,4 +1,4 @@
-// Local editor for books.json and paperModels.json. Available only in
+// Local editor for books.json, paperModels.json and lego.json. Available only in
 // `npm run dev` (see router.tsx). It edits a copy in the browser; nothing is
 // saved until you export the JSON and replace the file in public/data.
 import { useEffect, useMemo, useState } from "react";
@@ -207,7 +207,7 @@ export function CollectionEditor() {
     () =>
       items
         .filter((item) =>
-          matchesTerms([item.title, item.author, item.number, item.year, item.id], filter),
+          matchesTerms([item.title, item.author, item.number, item.year, item.id, item.alt, item.setNumber], filter),
         )
         .slice(0, MAX_LISTED),
     [items, filter],
@@ -238,7 +238,7 @@ export function CollectionEditor() {
   }
 
   function removeRecord() {
-    if (!selected || !window.confirm(`Usunąć rekord #${selected.id}: ${selected.title}?`)) return;
+    if (!selected || !window.confirm(`Usunąć rekord #${selected.id}: ${selected.title ?? selected.alt ?? ""}?`)) return;
     setItems((current) => current.filter((item) => item.id !== selected.id));
     setSelectedId(null);
     setDirty(true);
@@ -301,6 +301,7 @@ export function CollectionEditor() {
           >
             <option value="books">{COLLECTIONS.books.label}</option>
             <option value="paperModels">{COLLECTIONS.paperModels.label}</option>
+            <option value="lego">{COLLECTIONS.lego.label}</option>
           </select>
         </label>
         <button type="button" onClick={addRecord} disabled={loading || loadFailed}>
@@ -368,7 +369,7 @@ export function CollectionEditor() {
               className={item.id === selectedId ? styles.active : ""}
               onClick={() => setSelectedId(item.id)}
             >
-              #{item.id} — {String(item.title ?? "") || "(nowy rekord)"}
+              #{item.id} — {String(item.title ?? item.alt ?? "") || "(nowy rekord)"}
             </button>
           ))}
         </aside>

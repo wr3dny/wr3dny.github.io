@@ -2029,7 +2029,7 @@
         "number": "1",
         "title": "Galeona Zygmunta Augusta Smok",
         "scale": "1:200",
-        "owned": false
+        "owned": true
     },
     {
         "id": 255,
@@ -2333,7 +2333,7 @@
         "number": "12",
         "title": "Niszczyciel ORP „Burza”",
         "scale": "1:200",
-        "owned": false
+        "owned": true
     },
     {
         "id": 293,
@@ -2485,7 +2485,7 @@
         "number": "12",
         "title": "Czołg lekki Renault R17",
         "scale": "1:25",
-        "owned": false
+        "owned": true
     },
     {
         "id": 312,
@@ -2525,7 +2525,7 @@
         "number": "6",
         "title": "Samolot myśliwski PZL P-24G",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 317,
@@ -2541,7 +2541,7 @@
         "number": "9",
         "title": "Samolot myśliwsko-bombowy Mirage F1C",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 319,
@@ -2581,7 +2581,7 @@
         "number": "4-5",
         "title": "Krążownik przeciwlotniczy HMS Dido",
         "scale": "1:250",
-        "owned": false
+        "owned": true
     },
     {
         "id": 324,
@@ -2629,7 +2629,7 @@
         "number": "1-2",
         "title": "Żaglowiec z XVII wieku Mayflower",
         "scale": "1:100",
-        "owned": false
+        "owned": true
     },
     {
         "id": 330,
@@ -2645,7 +2645,7 @@
         "number": "4",
         "title": "Lekki czołg pływający T-38",
         "scale": "1:25",
-        "owned": false
+        "owned": true
     },
     {
         "id": 332,
@@ -2685,7 +2685,7 @@
         "number": "7",
         "title": "Samolot myśliwski Messerschmitt Me 109E",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 337,
@@ -2709,7 +2709,7 @@
         "number": "11-12",
         "title": "Lotniskowiec HMS Ark Royal",
         "scale": "1:300",
-        "owned": false
+        "owned": true
     },
     {
         "id": 340,
@@ -2757,7 +2757,7 @@
         "number": "7",
         "title": "Samolot myśliwsko-bombowy Messerschmitt bf 110 C",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 346,
@@ -2781,7 +2781,7 @@
         "number": "10-11",
         "title": "Pancernik Rodney",
         "scale": "1:300",
-        "owned": false
+        "owned": true
     },
     {
         "id": 349,
@@ -2869,7 +2869,7 @@
         "number": "2-3",
         "title": "Okręt liniowy Richelieu",
         "scale": "1:300",
-        "owned": false
+        "owned": true
     },
     {
         "id": 360,
@@ -2885,7 +2885,7 @@
         "number": "5",
         "title": "Samolot myśliwski Westland Whirlwind",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 362,
@@ -2917,7 +2917,7 @@
         "number": "10-11",
         "title": "Krążownik Nurnberg",
         "scale": "1:200",
-        "owned": false
+        "owned": true
     },
     {
         "id": 366,
@@ -2965,7 +2965,7 @@
         "number": "7-8",
         "title": "Czołg Mk VI Crusader III",
         "scale": "1:25",
-        "owned": false
+        "owned": true
     },
     {
         "id": 372,
@@ -2973,7 +2973,7 @@
         "number": "9",
         "title": "Śmigłowiec bojowy Bell AH-1 Cobra",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 373,
@@ -2981,7 +2981,7 @@
         "number": "10-11",
         "title": "Samolot bombowy Handley Page Hampden",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 374,
@@ -2997,7 +2997,7 @@
         "number": "1",
         "title": "Samoloty myśliwskie Fokker E III. i Sopwith PUP",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 376,
@@ -3037,7 +3037,7 @@
         "number": "9",
         "title": "Czołg pływający PZInz. 130",
         "scale": "1:25",
-        "owned": false
+        "owned": true
     },
     {
         "id": 381,
@@ -3053,7 +3053,7 @@
         "number": "12",
         "title": "Samolot myśliwski PWS-A (Avia BH-33)",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 383,
@@ -3061,7 +3061,7 @@
         "number": "1-2/96",
         "title": "Samolot Arado 196",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 384,
@@ -3085,7 +3085,7 @@
         "number": "6",
         "title": "Niszczyciel ORP „Burza”",
         "scale": "1:200",
-        "owned": false
+        "owned": true
     },
     {
         "id": 387,
@@ -3101,7 +3101,7 @@
         "number": "9",
         "title": "Samolot myśliwski Albatros D.III (Oef)",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 389,
@@ -3125,7 +3125,7 @@
         "number": "1",
         "title": "Czołg lekki 7 TP",
         "scale": "1:25",
-        "owned": false
+        "owned": true
     },
     {
         "id": 392,
@@ -3149,7 +3149,7 @@
         "number": "6",
         "title": "Śmigłowiec wielozadaniowy MI-2",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 395,
@@ -3181,7 +3181,7 @@
         "number": "12",
         "title": "Samolot wielozadaniowy Westland Lysander Mk. II",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 399,
@@ -3189,7 +3189,7 @@
         "number": "1-2",
         "title": "Śmigłowiec szturmowy Mi-28 Havoc",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 400,
@@ -3197,7 +3197,7 @@
         "number": "3",
         "title": "Samolot myśliwski Messerschmitt Me 163 B Komet",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 401,
@@ -3213,7 +3213,7 @@
         "number": "6",
         "title": "Samolot myśliwski Thunderbolt P-47",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 403,
@@ -3221,7 +3221,7 @@
         "number": "7",
         "title": "Samolot myśliwski Fokker E.V",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 404,
@@ -3245,7 +3245,7 @@
         "number": "12",
         "title": "Samolot szkolno-myśliwski Focke-Wulf Fw-56 Stosser",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 407,
@@ -3253,7 +3253,7 @@
         "number": "1-2",
         "title": "Samolot wielozadaniowy Messerschmitt Me 410",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 408,
@@ -3269,7 +3269,7 @@
         "number": "4-5",
         "title": "Samolot myśliwski F-16C",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 410,
@@ -3277,7 +3277,7 @@
         "number": "6",
         "title": "Samolot myśliwski Northrop F-5 E Tiger II",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 411,
@@ -3285,7 +3285,7 @@
         "number": "7-8",
         "title": "Dźwig samochodowy Star-25",
         "scale": "1:25",
-        "owned": false
+        "owned": true
     },
     {
         "id": 412,
@@ -3293,7 +3293,7 @@
         "number": "9",
         "title": "Czołg rozpoznawczy PZInz 140 (4TP)",
         "scale": "1:25",
-        "owned": false
+        "owned": true
     },
     {
         "id": 413,
@@ -3341,7 +3341,7 @@
         "number": "6",
         "title": "Okręt podwodny ORP Dzik",
         "scale": "1:100",
-        "owned": false
+        "owned": true
     },
     {
         "id": 419,
@@ -3349,7 +3349,7 @@
         "number": "7-8",
         "title": "Samolot bombowy Junkers JU 88 A4",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 420,
@@ -3493,7 +3493,7 @@
         "number": "10-11",
         "title": "Samolot myśliwski Grumman F4F Wildcat",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 438,
@@ -3501,7 +3501,7 @@
         "number": "12",
         "title": "Niszczyciel ORP „Burza”",
         "scale": "1:200",
-        "owned": false
+        "owned": true
     },
     {
         "id": 439,
@@ -4110,5 +4110,13 @@
         "title": "Okręt podwodny ORP \"Orzeł\"",
         "scale": "1:100",
         "owned": false
+    },
+    {
+        "id": 515,
+        "year": 2024,
+        "number": "10-11-12",
+        "title": "Samolot myśliwski P-51C Mustang",
+        "scale": "1:33",
+        "owned": true
     }
 ]

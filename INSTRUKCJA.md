@@ -30,7 +30,7 @@ Po publikacji otwórz https://wr3dny.github.io/ w Safari na iPhonie. Aby mieć s
 4. Popraw pola. ID jest tylko do odczytu, nowe ID powstaje automatycznie. „Dodaj rekord” tworzy pusty wpis; uzupełnij wymagane pola. „Usuń ten rekord” wymaga potwierdzenia.
 5. W modelach owned oznacza posiadanie: Tak = true, Nie = false. Książki wymagają title, author i co najmniej jednej wersji językowej (pole editions). W każdej wersji wpisz język (podpowiedzi: polish, english, german; można wpisać inny) i zaznacz formaty paperback, ebook, audiobook. Przyciskiem „Dodaj wersję językową” dopisujesz kolejny język tej samej książki, np. polska wersja papierowa i angielski ebook. Ta sama książka (tytuł + autor) może istnieć tylko w jednym rekordzie — duplikat blokuje eksport, a język lub format dopisz w istniejącym rekordzie. Modele wymagają title, number i dodatniego year. Numer modelu jest tekstem, np. 4a. Puste pola opcjonalne są zapisywane jako null.
 6. Usuń błędy walidacji. Niepoprawna kolekcja blokuje eksport.
-7. Kliknij „Eksportuj books.json” lub „Eksportuj paperModels.json”. Pobierany jest CAŁY katalog, również rekordy niewidoczne w wynikach wyszukiwania.
+7. Kliknij „Eksportuj books.json”, „Eksportuj paperModels.json” lub „Eksportuj lego.json”. Pobierany jest CAŁY katalog, również rekordy niewidoczne w wynikach wyszukiwania.
 8. Znajdź pobrany plik w folderze Pobrane. Przeglądarka może dodać do nazwy „(1)”. Zrób kopię aktualnego pliku z public/data poza tym folderem, np. w swoim folderze kopii zapasowych.
 9. Zastąp public/data/books.json lub public/data/paperModels.json pobranym plikiem, zachowując dokładną nazwę bez „(1)”.
 10. Odśwież stronę i sprawdź rekord oraz licznik. Dopiero podmiana pliku w projekcie utrwala zmianę dla kolejnych uruchomień i buildów.
@@ -61,7 +61,7 @@ Kolory, czcionki i promienie zaokrągleń obu motywów są w src/styles/variable
 ## Co gdzie jest
 public/data/books.json — jedyne aktywne źródło książek (pole editions: wersje językowe z formatami; skróty języków PL/EN/DE są w BOOK_LANGUAGES w src/types/collection.ts).
 public/data/paperModels.json — jedyne aktywne źródło modeli.
-src/const/lego.ts — aktywna wishlista LEGO.
+public/data/lego.json — aktywna wishlista LEGO (edytuj ręcznie lub w lokalnym edytorze; typ LegoSet jest w src/types/collection.ts).
 archive/wasgij.json — 131 zachowanych rekordów, jeszcze nieużywanych przez widok.
 archive/lego-legacy.json — 15 historycznych rekordów; nie oznaczają potwierdzonej kolekcji posiadanych. Folder archive nie jest kopiowany do dist.
 src/styles/variables.css — kolory i pozostałe ustawienia motywów.
