@@ -1557,7 +1557,7 @@
         "number": "3",
         "title": "Samolot liniowy Lublin R-VII",
         "scale": "1:50",
-        "owned": false
+        "owned": true
     },
     {
         "id": 196,
@@ -1693,7 +1693,7 @@
         "number": "9",
         "title": "Samolot bombowy Iljuszyn Il-28",
         "scale": "1:50",
-        "owned": false
+        "owned": true
     },
     {
         "id": 213,
@@ -1749,7 +1749,7 @@
         "number": "5-6",
         "title": "Żaglowiec Victory",
         "scale": "1:200",
-        "owned": false
+        "owned": true
     },
     {
         "id": 220,
@@ -1773,7 +1773,7 @@
         "number": "9",
         "title": "Okręt desantowy",
         "scale": null,
-        "owned": false
+        "owned": true
     },
     {
         "id": 223,
@@ -2125,7 +2125,7 @@
         "number": "2-3",
         "title": "Eskortowiec Tobruk",
         "scale": "1:100",
-        "owned": false
+        "owned": true
     },
     {
         "id": 267,
@@ -2533,7 +2533,7 @@
         "number": "7-8",
         "title": "Lekki krążownik HMS Penelope",
         "scale": "1:250",
-        "owned": false
+        "owned": true
     },
     {
         "id": 318,
