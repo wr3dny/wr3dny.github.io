@@ -2277,7 +2277,7 @@
         "number": "3",
         "title": "Samolot myśliwski Mitsubishi J2M Raiden",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 286,
@@ -2693,7 +2693,7 @@
         "number": "8-9",
         "title": "Samolot Dassault Mirage 2000",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 338,
@@ -2789,7 +2789,7 @@
         "number": "12",
         "title": "Samolot myśliwski Mitsubishi Ki-46 III Kai Dinah",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 350,
@@ -2877,7 +2877,7 @@
         "number": "4",
         "title": "Samolot szkolno-bojowy PZL I-22 Iryda",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 361,
@@ -2925,7 +2925,7 @@
         "number": "12",
         "title": "Samolot Yokosuka D4Y4/Suisei",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 367,
@@ -2949,7 +2949,7 @@
         "number": "4",
         "title": "Samolot myśliwski British Aerospace Sea Harrier",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 370,
@@ -3165,7 +3165,7 @@
         "number": "9",
         "title": "Samolot myśliwski Hawker Tempest F Mk. II",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 397,
@@ -3261,7 +3261,7 @@
         "number": "3",
         "title": "Samolot Kawanishi N1K1-Ja Shiden",
         "scale": "1:33",
-        "owned": false
+        "owned": true
     },
     {
         "id": 409,
